@@ -1,3 +1,8 @@
+"""One-line Yelp review from a game character rating its player.
+
+Writes the single entry line (<=199 chars) to /output/entry.txt,
+or to $OUTPUT_PATH when set (for local testing).
+"""
 import os
 
 LINE = "★☆☆☆☆ He made me eat 47 raw cabbages mid-boss-fight to save the good potions 'for later' — later was my funeral, and he still had 99 elixirs. Would not be possessed again."
